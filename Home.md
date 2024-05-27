@@ -1,19 +1,19 @@
 # Armada Game Documentation
 
 ## Table of Contents
-1. [Introduction](#introduction)
-2. [How to Play](#How-to-Play)
-3. [Game Setup](#game-setup)
-4. Game Components
-    1. [Assets](#assets)
-    2. [Audio](#audio)
-5. Game Logic
-    1. [Movement](#movement)
-    2. [Timers](#timers)
-    3. [Collisions](#collisions)
-6. [Game Over and Restart](#game-over-and-restart)
-7. [Methods Used](#Methods-Used)
-8. [Key Event Handlers](#key-event-handlers)
+1. [[#Introduction]]
+2. [[#How to Play]]
+3. [[#Game Setup]]
+4. [[#Game Components]]
+    1. [[#Assets]]
+    2. [[#Audio]]
+5. [[#Game Logic]]
+    1. [[#Movement]]
+    2. [[#Timers]]
+    3. [[#Collisions]]
+6. [[#Game Over and Restart]]
+7. [[#Other Methods Used]]
+8. [[#Key Event Handlers]]
 
 ## Introduction
 Armada is a 2D shooter game where the player controls a spaceship and must defeat enemies while avoiding collisions. The game includes multiple levels and various enemy types, with increasing difficulty as the player progresses.
@@ -424,7 +424,7 @@ private void GameOver(String prompt)
 
 ```
 
-## Methods Used
+## Other Methods Used
 ### Increase Ammo
 Increases the player's ammo when a power-up is collected.
 ```C#
