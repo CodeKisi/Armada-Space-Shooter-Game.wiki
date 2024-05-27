@@ -1,19 +1,19 @@
 # Armada Game Documentation
 
 ## Table of Contents
-1. [[#Introduction]]
-2. [[#How to Play]]
-3. [[#Game Setup]]
-4. [[#Game Components]]
-    1. [[#Assets]]
-    2. [[#Audio]]
-5. [[#Game Logic]]
-    1. [[#Movement]]
-    2. [[#Timers]]
-    3. [[#Collisions]]
-6. [[#Game Over and Restart]]
-7. [[#Other Methods Used]]
-8. [[#Key Event Handlers]]
+1. [Introduction](#Introduction)
+2. [How to Play]](#How to Play)
+3. [Game Setup](#Game Setup)
+4. [Game Components](#Game Components)
+    1. [Assets](#Assets)
+    2. [Audio](#Audio)
+5. [Game Logic](#Game Logic)
+    1. [Movement](#Movement)
+    2. [Timers](#Timers)
+    3. [Collisions](#Collisions)
+6. [Game Over and Restart](#Game Over and Restart)
+7. [Other Methods Used](#Other Methods Used)
+8. [Key Event Handlers](#Key Event Handlers)
 
 ## Introduction
 Armada is a 2D shooter game where the player controls a spaceship and must defeat enemies while avoiding collisions. The game includes multiple levels and various enemy types, with increasing difficulty as the player progresses.
