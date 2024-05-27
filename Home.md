@@ -2,7 +2,7 @@
 
 ## Table of Contents
 1. [Introduction](#Introduction)
-2. [How to Play]](#How to Play)
+2. [How to Play](#How to Play)
 3. [Game Setup](#Game Setup)
 4. [Game Components](#Game Components)
     1. [Assets](#Assets)
